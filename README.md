@@ -1,0 +1,1 @@
+Streams a YAML list of port-forwarded host GPG key fingerprints in O(1) memory, reporting expired entries on stderr with a non-zero exit code.
