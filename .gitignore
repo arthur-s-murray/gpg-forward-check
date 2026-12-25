@@ -1,0 +1,5 @@
+# gpg-forward-check (arthur-s-murray) local ignores
+*.log
+coverage/
+.DS_Store
+*.local
